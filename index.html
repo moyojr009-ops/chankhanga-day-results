@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chankhanga Day Results</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%236757d9%22/><text x=%2216%22 y=%2223%22 text-anchor=%22middle%22 font-size=%2220%22 font-family=%22Arial%22 fill=%22white%22 font-weight=%22bold%22>C</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">C</div>
+        <div>
+          <strong>Chankhanga</strong>
+          <span>Day Secondary School</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="learners">
+          <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Learners</span>
+        </button>
+        <button class="nav-item" data-view="classes">
+          <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h6M9 13h6M9 17h6"/></svg>
+          <span>Classes</span>
+        </button>
+        <button class="nav-item" data-view="subjects">
+          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Subjects</span>
+        </button>
+        <button class="nav-item" data-view="results">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>
+          <span>Results</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06-1.42 1.42-.06-.06A1.65 1.65 0 0 0 16.5 18a1.65 1.65 0 0 0-1 .6V19H13v-.4A1.65 1.65 0 0 0 12 17a1.65 1.65 0 0 0-1.82.33l-.06.06-1.42-1.42.06-.06A1.65 1.65 0 0 0 9 14.5a1.65 1.65 0 0 0-.6-1H8v-2.5h.4A1.65 1.65 0 0 0 10 10a1.65 1.65 0 0 0-.33-1.82l-.06-.06L11.03 6.7l.06.06A1.65 1.65 0 0 0 12.5 7a1.65 1.65 0 0 0 1-.6V6h2.5v.4A1.65 1.65 0 0 0 17 8a1.65 1.65 0 0 0 1.82-.33l.06-.06 1.42 1.42-.06.06A1.65 1.65 0 0 0 20 10.5a1.65 1.65 0 0 0 .6 1H21v2.5h-.4A1.65 1.65 0 0 0 19.4 15z"/></svg>
+          <span>Settings</span>
+        </button>
+        <button class="profile">
+          <div class="avatar">AM</div>
+          <div class="profile-copy">
+            <strong>Alex Mwale</strong>
+            <span>Administrator</span>
+          </div>
+          <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="term-status">
+          <span class="status-dot"></span>
+          <span>2026 Academic Year</span>
+          <strong>Term 1</strong>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span class="notification-dot"></span>
+          </button>
+          <button class="primary-button" id="enterMarksButton">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            Enter marks
+          </button>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">TERM 1 · 2026</p>
+            <h1>Good morning, Alex</h1>
+          </div>
+          <button class="secondary-button" id="exportButton">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            Export report
+          </button>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-icon purple"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div><span>Total learners</span><strong id="learnerCount">1,248</strong></div>
+            <span class="trend positive">+2.4%</span>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon blue"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h6M9 13h6M9 17h6"/></svg></div>
+            <div><span>Classes</span><strong>18</strong></div>
+            <span class="stat-caption">Junior & senior</span>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon orange"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <div><span>Subjects</span><strong>32</strong></div>
+            <span class="stat-caption">Across 18 classes</span>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon green"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+            <div><span>Results published</span><strong>86%</strong></div>
+            <span class="trend positive">+12%</span>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel results-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Recent results</h2>
+                <p>Latest learner performance updates</p>
+              </div>
+              <button class="text-button" id="viewAllButton">View all <span>→</span></button>
+            </div>
+            <div class="table-toolbar">
+              <label class="search-box">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+                <input id="searchInput" type="search" placeholder="Search learner or admission no." />
+              </label>
+              <select id="classFilter" aria-label="Filter by class">
+                <option value="all">All classes</option>
+                <option value="Form 1A">Form 1A</option>
+                <option value="Form 2B">Form 2B</option>
+                <option value="Form 3A">Form 3A</option>
+                <option value="Form 4C">Form 4C</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Learner</th>
+                    <th>Admission no.</th>
+                    <th>Class</th>
+                    <th>Average</th>
+                    <th>Status</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="resultsTable"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <aside class="panel progress-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Result progress</h2>
+                <p>Submission completion</p>
+              </div>
+            </div>
+            <div class="progress-ring" role="img" aria-label="86 percent complete">
+              <div class="ring-center"><strong id="completionValue">86%</strong><span>Complete</span></div>
+            </div>
+            <div class="progress-breakdown">
+              <div><span class="legend-dot green-dot"></span><span>Published</span><strong>1,073</strong></div>
+              <div><span class="legend-dot amber-dot"></span><span>In review</span><strong>112</strong></div>
+              <div><span class="legend-dot gray-dot"></span><span>Pending</span><strong>63</strong></div>
+            </div>
+            <button class="outline-button" id="reviewButton">Review pending results</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="marks-drawer" id="marksDrawer" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <p class="eyebrow">NEW ENTRY</p>
+          <h2>Enter learner marks</h2>
+        </div>
+        <button class="icon-button" id="closeDrawer" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form id="marksForm">
+        <div class="form-grid">
+          <label>Class
+            <select id="markClass" required>
+              <option value="">Select class</option>
+              <option>Form 1A</option><option>Form 2B</option><option>Form 3A</option><option>Form 4C</option>
+            </select>
+          </label>
+          <label>Learner
+            <select id="markLearner" required>
+              <option value="">Select learner</option>
+              <option>Chisomo Banda</option><option>Thandiwe Moyo</option><option>Kelvin Phiri</option><option>Grace Nyirenda</option><option>Gift Tembo</option>
+            </select>
+          </label>
+          <label>Subject
+            <select id="markSubject" required>
+              <option value="">Select subject</option>
+              <option>Mathematics</option><option>English</option><option>Biology</option><option>Physics</option><option>History</option>
+            </select>
+          </label>
+          <label>Term
+            <select id="markTerm" required>
+              <option>Term 1</option><option>Term 2</option><option>Term 3</option>
+            </select>
+          </label>
+          <label>Continuous assessment
+            <input id="caScore" type="number" min="0" max="30" placeholder="0–30" required />
+          </label>
+          <label>Examination score
+            <input id="examScore" type="number" min="0" max="100" placeholder="0–100" required />
+          </label>
+        </div>
+        <div class="calculated-score">
+          <span>Calculated total</span>
+          <strong id="calculatedTotal">—</strong>
+          <small>30% CA + 70% examination</small>
+        </div>
+        <button class="primary-button full-width" type="submit">Save result</button>
+      </form>
+    </aside>
+
+    <div class="toast" id="toast">
+      <div class="toast-icon">✓</div>
+      <div><strong>Result saved</strong><span>The learner record was updated.</span></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
